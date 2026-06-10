@@ -1,0 +1,178 @@
+.education-section {
+  position: relative;
+}
+
+.timeline-container {
+  position: relative;
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 20px 0;
+}
+
+/* Vertical Timeline Track */
+.timeline-track {
+  position: absolute;
+  top: 0;
+  left: 30px;
+  height: 100%;
+  width: 3px;
+  background: var(--timeline-line);
+  border-radius: 2px;
+}
+
+.timeline-item {
+  position: relative;
+  margin-bottom: 50px;
+  padding-left: 80px;
+}
+
+.timeline-item:last-child {
+  margin-bottom: 0;
+}
+
+/* Timeline Dot/Marker */
+.timeline-marker {
+  position: absolute;
+  top: 15px;
+  left: 11px;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: var(--glass-bg);
+  border: 2px solid var(--glass-border);
+  box-shadow: var(--glass-shadow);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 5;
+  transition: all 0.4s ease;
+}
+
+.marker-icon {
+  color: var(--accent-primary);
+  transition: transform 0.4s ease;
+}
+
+.timeline-item:hover .timeline-marker {
+  border-color: var(--accent-primary);
+  box-shadow: 0 0 15px var(--accent-glow);
+  transform: scale(1.1);
+}
+
+.timeline-item:hover .marker-icon {
+  transform: rotate(15deg);
+}
+
+/* Current active item styling */
+.timeline-item.current .timeline-marker {
+  background: var(--accent-gradient);
+  border-color: transparent;
+  box-shadow: 0 0 20px var(--accent-glow);
+}
+
+.timeline-item.current .marker-icon {
+  color: #ffffff;
+}
+
+/* Timeline Card */
+.timeline-card {
+  padding: 30px;
+}
+
+.timeline-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+.timeline-period {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--accent-primary);
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: rgba(37, 99, 235, 0.08);
+  padding: 4px 12px;
+  border-radius: 12px;
+}
+
+[data-theme='dark'] .timeline-period {
+  color: var(--accent-secondary);
+  background: rgba(59, 130, 246, 0.12);
+}
+
+.status-badge {
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  background: linear-gradient(135deg, #10b981 0%, #059669 100%);
+  color: #ffffff;
+  padding: 3px 10px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(16, 185, 129, 0.2);
+}
+
+.timeline-degree {
+  font-size: 1.4rem;
+  color: var(--text-primary);
+  margin-bottom: 6px;
+  font-weight: 700;
+}
+
+.timeline-institution {
+  font-size: 1.05rem;
+  color: var(--text-secondary);
+  font-weight: 600;
+  margin-bottom: 12px;
+}
+
+.timeline-meta {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 15px;
+}
+
+.timeline-location {
+  font-size: 0.85rem;
+  color: var(--text-tertiary);
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.card-icon {
+  flex-shrink: 0;
+}
+
+.timeline-desc {
+  font-size: 0.95rem;
+  color: var(--text-secondary);
+  line-height: 1.6;
+}
+
+@media (max-width: 640px) {
+  .timeline-track {
+    left: 20px;
+  }
+  .timeline-marker {
+    left: 1px;
+  }
+  .timeline-item {
+    padding-left: 55px;
+    margin-bottom: 40px;
+  }
+  .timeline-card {
+    padding: 20px;
+  }
+  .timeline-degree {
+    font-size: 1.15rem;
+  }
+  .timeline-card-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+  }
+}
