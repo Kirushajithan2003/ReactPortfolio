@@ -14,7 +14,8 @@ export default function Projects() {
       tech: ['Java', 'MySQL', 'JDBC', 'CSS'],
       github: 'https://github.com/Kirushajithan2003',
       demo: '#',
-      icon: <Bus size={40} className="project-svg-icon" />,
+      icon: <Bus size={40} className="project-svg-icon" />, 
+      image: 'https://i.postimg.cc/d36qrZQK/Screenshot-2026-06-11-020248.png',
     },
     {
       title: 'Netflix UI Frontend Clone',
@@ -23,25 +24,17 @@ export default function Projects() {
       tech: ['React.js', 'JavaScript', 'HTML5', 'CSS3', 'Vite'],
       github: 'https://github.com/Kirushajithan2003',
       demo: '#',
-      icon: <Film size={40} className="project-svg-icon" />,
+      image: 'https://i.postimg.cc/rmvhjfmr/Screenshot-2026-06-11-021247.png', 
     },
     {
       title: 'E-Commerce Website',
       category: 'React/JS',
-      description: 'A collaborative group project. Includes user accounts, full-featured shopping carts, reviews, order checkout pipelines, and a robust admin inventory panel.',
-      tech: ['React.js', 'Node.js', 'MongoDB', 'JavaScript', 'Bootstrap'],
+      description: 'A modern e-commerce platform with product listings, shopping cart, checkout flow, and payment integration.',
+      tech: ['React.js', 'JavaScript', 'HTML5', 'CSS3', 'Vite'],
       github: 'https://github.com/Kirushajithan2003',
       demo: '#',
-      icon: <ShoppingBag size={40} className="project-svg-icon" />,
-    },
-    {
-      title: 'Library Management System',
-      category: 'Python',
-      description: 'An interactive database utility. Facilitates book tracking, membership logs, checkouts, due-date reminders, and statistical transaction graphs.',
-      tech: ['Python', 'MySQL', 'Tkinter', 'Data Analysis'],
-      github: 'https://github.com/Kirushajithan2003',
-      demo: '#',
-      icon: <Book size={40} className="project-svg-icon" />,
+      icon: <ShoppingBag size={40} className="project-svg-icon" />, 
+      image: 'https://i.postimg.cc/pT8rhdnr/Screenshot-2026-06-11-015049.png',
     },
     {
       title: 'Logistics and Management System',
@@ -100,7 +93,9 @@ export default function Projects() {
               <div className="project-details">
                 <h3 className="project-title">{project.title}</h3>
                 <p className="project-desc">{project.description}</p>
-                
+                {project.image && (
+                  <img src={project.image} alt={project.title} className="project-image" />
+                )}
                 <div className="project-tech-badges">
                   {project.tech.map((t, tIndex) => (
                     <span key={tIndex} className="tech-badge">{t}</span>

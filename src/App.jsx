@@ -8,7 +8,7 @@ import Certifications from './components/Certifications';
 import Skills from './components/Skills';
 import Services from './components/Services';
 import Projects from './components/Projects';
-import UIUXShowcase from './components/UIUXShowcase';
+
 import Contact from './components/Contact';
 import Footer from './components/Footer';
 
@@ -87,9 +87,7 @@ export default function App() {
               <Projects />
             </div>
 
-            <div className="reveal-on-scroll">
-              <UIUXShowcase />
-            </div>
+
 
             <div className="reveal-on-scroll">
               <Contact />

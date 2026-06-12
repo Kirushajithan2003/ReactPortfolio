@@ -56,7 +56,7 @@ export default function Hero() {
   return (
     <section id="home" className="hero-section">
       <div className="hero-container">
-        
+
         {/* Text Grid Area */}
         <div className="hero-text-area">
           <div className="hero-badge-container">
@@ -64,10 +64,10 @@ export default function Hero() {
               <Terminal size={14} className="badge-icon" /> Ready for Internship
             </span>
           </div>
-          
+
           <h2 className="hero-intro-text">Hello, I'm</h2>
           <h1 className="hero-name">Sriranjan Kirushajithan</h1>
-          
+
           <div className="hero-typing-container">
             <span className="hero-role-label">Aspiring </span>
             <span className="hero-typed-text">{typedText}</span>
@@ -75,8 +75,8 @@ export default function Hero() {
           </div>
 
           <p className="hero-description">
-            Information Technology student at the Institute of Technology, University of Moratuwa. 
-            Passionate about crafting robust systems, designing premium user experiences, 
+            Information Technology student at the Institute of Technology, University of Moratuwa.
+            Passionate about crafting robust systems, designing premium user experiences,
             and diving deep into data analytics and cloud solutions.
           </p>
 
@@ -105,20 +105,20 @@ export default function Hero() {
                 {/* Outer concentric circles */}
                 <circle cx="100" cy="100" r="80" stroke="var(--accent-secondary)" strokeWidth="1" strokeDasharray="5 5" opacity="0.3" />
                 <circle cx="100" cy="100" r="65" stroke="var(--accent-primary)" strokeWidth="1.5" opacity="0.4" />
-                
+
                 {/* Tech node connections */}
                 <line x1="100" y1="35" x2="145" y2="70" stroke="var(--accent-primary)" strokeWidth="1.5" opacity="0.6" />
                 <line x1="145" y1="70" x2="130" y2="135" stroke="var(--accent-secondary)" strokeWidth="1.5" opacity="0.6" />
                 <line x1="130" y1="135" x2="70" y2="135" stroke="var(--accent-primary)" strokeWidth="1.5" opacity="0.6" />
                 <line x1="70" y1="135" x2="55" y2="70" stroke="var(--accent-secondary)" strokeWidth="1.5" opacity="0.6" />
                 <line x1="55" y1="70" x2="100" y2="35" stroke="var(--accent-primary)" strokeWidth="1.5" opacity="0.6" />
-                
+
                 <line x1="100" y1="35" x2="100" y2="100" stroke="var(--accent-secondary)" strokeWidth="1" opacity="0.4" />
                 <line x1="145" y1="70" x2="100" y2="100" stroke="var(--accent-primary)" strokeWidth="1" opacity="0.4" />
                 <line x1="130" y1="135" x2="100" y2="100" stroke="var(--accent-secondary)" strokeWidth="1" opacity="0.4" />
                 <line x1="70" y1="135" x2="100" y2="100" stroke="var(--accent-primary)" strokeWidth="1" opacity="0.4" />
                 <line x1="55" y1="70" x2="100" y2="100" stroke="var(--accent-secondary)" strokeWidth="1" opacity="0.4" />
-                
+
                 {/* Glowing Nodes */}
                 <circle cx="100" cy="35" r="7" fill="var(--accent-primary)" />
                 <circle cx="145" cy="70" r="7" fill="var(--accent-secondary)" />
@@ -126,11 +126,11 @@ export default function Hero() {
                 <circle cx="70" cy="135" r="7" fill="var(--accent-secondary)" />
                 <circle cx="55" cy="70" r="7" fill="var(--accent-primary)" />
                 <circle cx="100" cy="100" r="12" fill="var(--accent-primary)" />
-                
+
                 {/* Core initials */}
                 <text x="100" y="105" textAnchor="middle" fill="#ffffff" fontSize="11" fontWeight="bold" fontFamily="var(--font-heading)">SK</text>
               </svg>
-              
+
               <div className="hero-stats-badge glass-panel">
                 <span className="stats-number">IT</span>
                 <span className="stats-label">Undergrad</span>
